@@ -1,0 +1,669 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My-school-portifolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAVIGATION  -->
+  <header class="nav-wrapper" id="navbar">
+    <nav class="nav-inner">
+      <a href="#hero" class="nav-logo">
+        <span class="logo-bracket"> >{ </span>
+        LB
+        <span class="logo-bracket"> }< </span>
+      </a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#experience" class="nav-link">Experience</a></li>
+        <li><a href="#certifications" class="nav-link">Certifications</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button class="theme-btn" id="themeToggle" aria-label="Toggle theme">
+          <i class="fas fa-moon" id="themeIcon"></i>
+        </button>
+        <a href="#contact" class="nav-cta">Available For Hire </a>
+        <button class="burger" id="burger" aria-label="Open menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <!-- HERO SECTION -->
+  <section class="hero" id="hero">
+    <div class="hero-bg-grid"></div>
+    <div class="hero-blob blob-1"></div>
+    <div class="hero-blob blob-2"></div>
+
+    <div class="hero-content container">
+      <div class="hero-text">
+        <p class="hero-eyebrow">
+          <span class="eyebrow-dot"></span>
+          Available for hire
+        </p>
+        <h1 class="hero-heading">
+          Hi, I'm<br />
+          <em class="hero-name">BWALYA LUCKSON</em>
+        </h1>
+        <p class="hero-role">Full Stack Developer</p>
+        <p class="hero-bio">
+          I craft performant, scalable web applications from database to deployment.
+          With a sharp eye for design and a passion for clean code, I turn complex
+          requirements into elegant digital experiences.
+        </p>
+        <div class="hero-actions">
+          <a href="#projects" class="btn btn-primary">
+            <i class="fas fa-folder-open"></i> View Projects
+          </a>
+          <a href="#contact" class="btn btn-ghost">
+            <i class="fas fa-paper-plane"></i> Contact Me
+          </a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat">
+            <strong>1+</strong>
+            <span>Years Exp.</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat">
+            <strong>8+</strong>
+            <span>Projects</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat">
+            <strong>6+</strong>
+            <span>Clients</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="hero-card-stack">
+          <div class="hc hc-back"></div>
+          <div class="hc hc-mid"></div>
+          <div class="hc hc-front">
+            <div class="hc-avatar">
+              <i class="fas fa-code"></i>
+            </div>
+            <div class="hc-tag tag-react">React</div>
+            <div class="hc-tag tag-node">Node.js</div>
+            <div class="hc-tag tag-db">MongoDB</div>
+            <div class="hc-tag tag-cloud">Express</div>
+            <div class="hc-ring"></div>
+          </div>
+        </div>
+        <div class="hero-scroll-hint">
+          <span>Scroll</span>
+          <div class="scroll-line"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS SECTION -->
+  <section class="section" id="projects">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-label">What I've Have Worked On</span>
+        <h2 class="section-title">Featured <em>Projects</em></h2>
+        <div class="title-rule"></div>
+      </div>
+
+      <div class="filter-row reveal">
+        <button class="filter active" data-filter="all">All</button>
+        <button class="filter" data-filter="web">Web App</button>
+        <button class="filter" data-filter="api">API / Backend</button>
+        <button class="filter" data-filter="mobile">Mobile</button>
+        <button class="filter" data-filter="tool">Dev Tool</button>
+      </div>
+
+      <div class="projects-grid" id="projectsGrid">
+
+        <!-- PROJECT 1 -->
+        <article class="project-card reveal" data-category="web">
+          <div class="pc-accent"></div>
+          <div class="pc-index">01</div>
+          <div class="pc-body">
+            <h3 class="pc-title">E-Commerce Platform</h3>
+            <p class="pc-desc">
+              Full-featured online store with product catalogue, cart, Stripe checkout,
+              admin dashboard, and real-time order tracking.
+            </p>
+            <ul class="pc-stack">
+              <li>React</li><li>Node.js</li><li>PostgreSQL</li>
+              <li>Stripe</li><li>Redis</li>
+            </ul>
+          </div>
+          <div class="pc-links">
+            <a href="#" target="_blank" rel="noopener" class="pc-link">
+              <i class="fab fa-github"></i> GitHub
+            </a>
+            <a href="#" target="_blank" rel="noopener" class="pc-link pc-link--live">
+              <i class="fas fa-arrow-up-right-from-square"></i> Live
+            </a>
+          </div>
+        </article>
+
+        <!-- PROJECT 2 -->
+        <article class="project-card reveal" data-category="api">
+          <div class="pc-accent"></div>
+          <div class="pc-index">02</div>
+          <div class="pc-body">
+            <h3 class="pc-title">Task Manager REST API</h3>
+            <p class="pc-desc">
+              Robust RESTful API with JWT auth, role-based access, WebSocket
+              notifications, rate limiting, and Swagger docs.
+            </p>
+            <ul class="pc-stack">
+              <li>Express.js</li><li>MongoDB</li><li>JWT</li>
+              <li>Socket.io</li><li>Docker</li>
+            </ul>
+          </div>
+          <div class="pc-links">
+            <a href="#" target="_blank" rel="noopener" class="pc-link">
+              <i class="fab fa-github"></i> GitHub
+            </a>
+            <a href="#" target="_blank" rel="noopener" class="pc-link pc-link--live">
+              <i class="fas fa-arrow-up-right-from-square"></i> Live
+            </a>
+          </div>
+        </article>
+
+        <!-- PROJECT 3 -->
+        <article class="project-card reveal" data-category="web">
+          <div class="pc-accent"></div>
+          <div class="pc-index">03</div>
+          <div class="pc-body">
+            <h3 class="pc-title">Health Analytics Dashboard</h3>
+            <p class="pc-desc">
+              Interactive health dashboard with data visualisation, appointment
+              scheduling, and patient record management.
+            </p>
+            <ul class="pc-stack">
+              <li>Vue.js</li><li>Django</li><li>Chart.js</li>
+              <li>Python</li><li>AWS</li>
+            </ul>
+          </div>
+          <div class="pc-links">
+            <a href="#" target="_blank" rel="noopener" class="pc-link">
+              <i class="fab fa-github"></i> GitHub
+            </a>
+            <a href="#" target="_blank" rel="noopener" class="pc-link pc-link--live">
+              <i class="fas fa-arrow-up-right-from-square"></i> Live
+            </a>
+          </div>
+        </article>
+
+        <!-- PROJECT 4 -->
+        <article class="project-card reveal" data-category="mobile">
+          <div class="pc-accent"></div>
+          <div class="pc-index">04</div>
+          <div class="pc-body">
+            <h3 class="pc-title">Finance Tracker App</h3>
+            <p class="pc-desc">
+              Mobile-first personal finance app with expense tracking, savings
+              goals, and AI-powered spending insights.
+            </p>
+            <ul class="pc-stack">
+              <li>React Native</li><li>Firebase</li>
+              <li>TypeScript</li><li>Expo</li>
+            </ul>
+          </div>
+          <div class="pc-links">
+            <a href="#" target="_blank" rel="noopener" class="pc-link">
+              <i class="fab fa-github"></i> GitHub
+            </a>
+            <a href="#" target="_blank" rel="noopener" class="pc-link pc-link--live">
+              <i class="fas fa-arrow-up-right-from-square"></i> Live
+            </a>
+          </div>
+        </article>
+
+        <!-- PROJECT 5 -->
+        <article class="project-card reveal" data-category="tool">
+          <div class="pc-accent"></div>
+          <div class="pc-index">05</div>
+          <div class="pc-body">
+            <h3 class="pc-title">CLI Code Generator</h3>
+            <p class="pc-desc">
+              Developer CLI tool that scaffolds full project structures, generates
+              boilerplate code, and sets up CI/CD pipelines automatically.
+            </p>
+            <ul class="pc-stack">
+              <li>Node.js</li><li>Commander.js</li>
+              <li>Handlebars</li><li>Shell</li>
+            </ul>
+          </div>
+          <div class="pc-links">
+            <a href="#" target="_blank" rel="noopener" class="pc-link">
+              <i class="fab fa-github"></i> GitHub
+            </a>
+            <a href="#" target="_blank" rel="noopener" class="pc-link pc-link--live">
+              <i class="fas fa-arrow-up-right-from-square"></i> Live
+            </a>
+          </div>
+        </article>
+
+        <!-- PROJECT 6 -->
+        <article class="project-card reveal" data-category="api">
+          <div class="pc-accent"></div>
+          <div class="pc-index">06</div>
+          <div class="pc-body">
+            <h3 class="pc-title">Microservices Gateway</h3>
+            <p class="pc-desc">
+              API gateway with service mesh, load balancing, circuit breakers,
+              and centralised observability across distributed services.
+            </p>
+            <ul class="pc-stack">
+              <li>Go</li><li>Kubernetes</li><li>Nginx</li>
+              <li>Prometheus</li><li>Grafana</li>
+            </ul>
+          </div>
+          <div class="pc-links">
+            <a href="#" target="_blank" rel="noopener" class="pc-link">
+              <i class="fab fa-github"></i> GitHub
+            </a>
+            <a href="#" target="_blank" rel="noopener" class="pc-link pc-link--live">
+              <i class="fas fa-arrow-up-right-from-square"></i> Live
+            </a>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE SECTION -->
+  <section class="section section--alt" id="experience">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-label">Career journey</span>
+        <h2 class="section-title">Work <em>Experience</em></h2>
+        <div class="title-rule"></div>
+      </div>
+
+      <div class="timeline">
+
+        <div class="tl-item reveal">
+          <div class="tl-marker">
+            <div class="tl-dot"></div>
+          </div>
+          <div class="tl-content">
+            <div class="tl-meta">
+              <span class="tl-date"><i class="far fa-calendar"></i> Jan 2023 — Present</span>
+              <span class="tl-badge tl-badge--current">Current</span>
+            </div>
+            <h3 class="tl-role">Senior Full Stack Developer</h3>
+            <p class="tl-company"><i class="fas fa-building"></i> Tech Solutions Ltd.</p>
+            <ul class="tl-bullets">
+              <li>Architected a multi-tenant SaaS platform serving 15+ enterprise clients across the region</li>
+              <li>Led a team of 4 developers — code reviews, sprint planning, and CI/CD with GitHub Actions</li>
+              <li>Reduced API response times by 60% via query optimisation, Redis caching, and indexing</li>
+              <li>Built RESTful & GraphQL APIs consumed by web, mobile, and third-party integrations</li>
+              <li><strong>Stack:</strong> React · Node.js · PostgreSQL · Redis · AWS · Docker</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="tl-item reveal">
+          <div class="tl-marker">
+            <div class="tl-dot"></div>
+          </div>
+          <div class="tl-content">
+            <div class="tl-meta">
+              <span class="tl-date"><i class="far fa-calendar"></i> Jun 2021 — Dec 2022</span>
+            </div>
+            <h3 class="tl-role">Full Stack Developer</h3>
+            <p class="tl-company"><i class="fas fa-building"></i> Digital Agency Co.</p>
+            <ul class="tl-bullets">
+              <li>Delivered 10+ client-facing web apps — e-commerce, booking, and management systems</li>
+              <li>Integrated mobile money payment gateways (MTN, Airtel, Visa) into web platforms</li>
+              <li>Designed and maintained relational and NoSQL databases for high-availability systems</li>
+              <li>Collaborated with designers and clients to ship on schedule, every time</li>
+              <li><strong>Stack:</strong> Vue.js · Laravel · MySQL · MongoDB · DigitalOcean</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="tl-item reveal">
+          <div class="tl-marker">
+            <div class="tl-dot"></div>
+          </div>
+          <div class="tl-content">
+            <div class="tl-meta">
+              <span class="tl-date"><i class="far fa-calendar"></i> Mar 2020 — May 2021</span>
+            </div>
+            <h3 class="tl-role">Junior Web Developer</h3>
+            <p class="tl-company"><i class="fas fa-laptop-code"></i> Freelance / Contract</p>
+            <ul class="tl-bullets">
+              <li>Built websites and landing pages for SMEs — from brief to launch</li>
+              <li>Created custom WordPress themes and plugins to meet exact brand requirements</li>
+              <li>Managed full deployment: hosting setup, SSL, domain configuration, performance tuning</li>
+              <li><strong>Stack:</strong> HTML · CSS · JavaScript · PHP · WordPress</li>
+            </ul>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CERTIFICATIONS -->
+  <section class="section" id="certifications">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-label">Verified credentials</span>
+        <h2 class="section-title">Certifi<em>cations</em></h2>
+        <div class="title-rule"></div>
+      </div>
+
+      <div class="certs-grid">
+
+        <div class="cert-card reveal">
+          <div class="cert-glow"></div>
+          <div class="cert-icon cert-icon--gold">
+            <i class="fab fa-aws"></i>
+          </div>
+          <div class="cert-body">
+            <h3 class="cert-name">AWS Solutions Architect – Associate</h3>
+            <p class="cert-org"><i class="fas fa-check-circle"></i> Amazon Web Services</p>
+            <p class="cert-date">March 2024</p>
+          </div>
+          <a href="#" target="_blank" rel="noopener" class="cert-verify">
+            <i class="fas fa-shield-halved"></i> Verify
+          </a>
+        </div>
+
+        <div class="cert-card reveal">
+          <div class="cert-glow"></div>
+          <div class="cert-icon cert-icon--blue">
+            <i class="fab fa-microsoft"></i>
+          </div>
+          <div class="cert-body">
+            <h3 class="cert-name">Microsoft Azure Fundamentals (AZ-900)</h3>
+            <p class="cert-org"><i class="fas fa-check-circle"></i> Microsoft</p>
+            <p class="cert-date">November 2023</p>
+          </div>
+          <a href="#" target="_blank" rel="noopener" class="cert-verify">
+            <i class="fas fa-shield-halved"></i> Verify
+          </a>
+        </div>
+
+        <div class="cert-card reveal">
+          <div class="cert-glow"></div>
+          <div class="cert-icon cert-icon--green">
+            <i class="fas fa-leaf"></i>
+          </div>
+          <div class="cert-body">
+            <h3 class="cert-name">MongoDB Certified Developer Associate</h3>
+            <p class="cert-org"><i class="fas fa-check-circle"></i> MongoDB University</p>
+            <p class="cert-date">July 2023</p>
+          </div>
+          <a href="#" target="_blank" rel="noopener" class="cert-verify">
+            <i class="fas fa-shield-halved"></i> Verify
+          </a>
+        </div>
+
+        <div class="cert-card reveal">
+          <div class="cert-glow"></div>
+          <div class="cert-icon cert-icon--purple">
+            <i class="fab fa-react"></i>
+          </div>
+          <div class="cert-body">
+            <h3 class="cert-name">Meta Front-End Developer Certificate</h3>
+            <p class="cert-org"><i class="fas fa-check-circle"></i> Meta / Coursera</p>
+            <p class="cert-date">April 2023</p>
+          </div>
+          <a href="#" target="_blank" rel="noopener" class="cert-verify">
+            <i class="fas fa-shield-halved"></i> Verify
+          </a>
+        </div>
+
+        <div class="cert-card reveal">
+          <div class="cert-glow"></div>
+          <div class="cert-icon cert-icon--red">
+            <i class="fab fa-google"></i>
+          </div>
+          <div class="cert-body">
+            <h3 class="cert-name">Google Professional Cloud Developer</h3>
+            <p class="cert-org"><i class="fas fa-check-circle"></i> Google Cloud</p>
+            <p class="cert-date">January 2024</p>
+          </div>
+          <a href="#" target="_blank" rel="noopener" class="cert-verify">
+            <i class="fas fa-shield-halved"></i> Verify
+          </a>
+        </div>
+
+        <div class="cert-card reveal">
+          <div class="cert-glow"></div>
+          <div class="cert-icon cert-icon--teal">
+            <i class="fab fa-docker"></i>
+          </div>
+          <div class="cert-body">
+            <h3 class="cert-name">Docker Certified Associate (DCA)</h3>
+            <p class="cert-org"><i class="fas fa-check-circle"></i> Docker Inc.</p>
+            <p class="cert-date">September 2023</p>
+          </div>
+          <a href="#" target="_blank" rel="noopener" class="cert-verify">
+            <i class="fas fa-shield-halved"></i> Verify
+          </a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS section -->
+  <section class="section section--alt" id="skills">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-label">Technical stack</span>
+        <h2 class="section-title">My <em>Skills</em></h2>
+        <div class="title-rule"></div>
+      </div>
+
+      <div class="skills-layout">
+
+        <div class="skill-group reveal">
+          <h3 class="sg-title"><i class="fas fa-desktop"></i> Frontend</h3>
+          <div class="skill-bars">
+            <div class="sb-item">
+              <div class="sb-label"><span> React </span><span class="sb-pct">92%</span></div>
+              <div class="sb-track"><div class="sb-fill" data-w="92"></div></div>
+            </div>
+            <div class="sb-item">
+              <div class="sb-label"><span> Tailwind </span><span class="sb-pct">85%</span></div>
+              <div class="sb-track"><div class="sb-fill" data-w="85"></div></div>
+            </div>
+            <div class="sb-item">
+              <div class="sb-label"><span> TypeScript </span><span class="sb-pct">88%</span></div>
+              <div class="sb-track"><div class="sb-fill" data-w="88"></div></div>
+            </div>
+            <div class="sb-item">
+              <div class="sb-label"><span> CSS </span><span class="sb-pct">90%</span></div>
+              <div class="sb-track"><div class="sb-fill" data-w="90"></div></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="skill-group reveal">
+          <h3 class="sg-title"><i class="fas fa-server"></i> Backend</h3>
+          <div class="skill-bars">
+            <div class="sb-item">
+              <div class="sb-label"><span> Node.js </span><span class="sb-pct">90%</span></div>
+              <div class="sb-track"><div class="sb-fill" data-w="90"></div></div>
+            </div>
+            <div class="sb-item">
+              <div class="sb-label"><span> Express </span><span class="sb-pct">80%</span></div>
+              <div class="sb-track"><div class="sb-fill" data-w="80"></div></div>
+            </div>
+            <div class="sb-item">
+              <div class="sb-label"><span> PHP </span><span class="sb-pct">83%</span></div>
+              <div class="sb-track"><div class="sb-fill" data-w="83"></div></div>
+            </div>
+            <div class="sb-item">
+              <div class="sb-label"><span> Python </span><span class="sb-pct">75%</span></div>
+              <div class="sb-track"><div class="sb-fill" data-w="75"></div></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="skill-group reveal">
+          <h3 class="sg-title"><i class="fas fa-database"></i> Data &amp; Cloud</h3>
+          <div class="skill-bars">
+            <div class="sb-item">
+              <div class="sb-label"><span> PostgreSQL </span><span class="sb-pct">88%</span></div>
+              <div class="sb-track"><div class="sb-fill" data-w="88"></div></div>
+            </div>
+            <div class="sb-item">
+              <div class="sb-label"><span> MongoDB </span><span class="sb-pct">85%</span></div>
+              <div class="sb-track"><div class="sb-fill" data-w="85"></div></div>
+            </div>
+            <div class="sb-item">
+              <div class="sb-label"><span> MySQL </span><span class="sb-pct">80%</span></div>
+              <div class="sb-track"><div class="sb-fill" data-w="80"></div></div>
+            </div>
+           
+          </div>
+        </div>
+
+        <div class="skill-group reveal">
+          <h3 class="sg-title"><i class="fas fa-wrench"></i> Tools &amp; Practices</h3>
+          <div class="tag-cloud">
+            <span class="tag">Git</span>
+            <span class="tag">GitHub Actions</span>
+            <span class="tag">Jest</span>
+            <span class="tag">Vitest</span>
+            <span class="tag">Figma</span>
+            <span class="tag">Linux</span>
+            <span class="tag">REST APIs</span>
+            <span class="tag">CI/CD</span>
+            <span class="tag">Agile/Scrum</span>
+            <span class="tag">TDD</span>
+            <span class="tag">Nginx</span>
+            <span class="tag">Webpack</span>
+            <span class="tag">Vite</span>
+            <span class="tag">Postman</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!--CONTACT section -->
+
+  <section class="section" id="contact">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-label">Let's work together</span>
+        <h2 class="section-title">Get In <em>Touch</em></h2>
+        <div class="title-rule"></div>
+      </div>
+
+      <div class="contact-layout">
+
+        <div class="contact-info reveal">
+          <div class="ci-intro">
+            <h3>Open to new opportunities</h3>
+            <p>
+              Whether you have a project to build, a team to join, or just want to
+              connect — drop me a message and I'll get back to you within 24 hours.
+            </p>
+          </div>
+
+          <div class="ci-links">
+            <a href="mailto:lucksonbwalya166@gmail.com" class="ci-link">
+              <div class="ci-icon"><i class="fas fa-envelope"></i></div>
+              <div>
+                <small>Email</small>
+                <span>lucksonbwalya166@gmail.com</span>
+              </div>
+            </a>
+            <a href="https://github.com/LUCKSON-BWALYA" target="_blank" rel="noopener" class="ci-link">
+              <div class="ci-icon"><i class="fab fa-github"></i></div>
+              <div>
+                <small>GitHub</small>
+                <span>github.com/LUCKSON-BWALYA</span>
+              </div>
+            </a>
+            <a href="https://linkedin.com/in/lb166" target="_blank" rel="noopener" class="ci-link">
+              <div class="ci-icon"><i class="fab fa-linkedin-in"></i></div>
+              <div>
+                <small>LinkedIn</small>
+                <span>linkedin.com/in/lb166</span>
+              </div>
+            </a>
+            <div class="ci-link ci-link--static">
+              <div class="ci-icon"><i class="fas fa-location-dot"></i></div>
+              <div>
+                <small>Location</small>
+                <span>Lusaka , Zambia</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <form class="contact-form reveal" id="contactForm" novalidate>
+          <div class="form-row">
+            <div class="form-field">
+              <label for="cName">Name</label>
+              <input type="text" id="cName" name="name" placeholder="Your full name" required />
+            </div>
+            <div class="form-field">
+              <label for="cEmail">Email</label>
+              <input type="email" id="cEmail" name="email" placeholder="yourname@gmail.com" required />
+            </div>
+          </div>
+          <div class="form-field">
+            <label for="cSubject">Subject</label>
+            <input type="text" id="cSubject" name="subject" placeholder="What is this about?" />
+          </div>
+          <div class="form-field">
+            <label for="cMessage">Message</label>
+            <textarea id="cMessage" name="message" rows="5" placeholder="Tell me about your project or idea…" required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full">
+            <i class="fas fa-paper-plane"></i> Send Message
+          </button>
+        </form>
+
+      </div>
+    </div>
+  </section>
+
+  <!--FOOTER section -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p class="footer-copy">
+        Designed &amp; Built by <strong>Developer LB (Luckson bwalya) </strong> · © <span id="year"></span>
+      </p>
+      <div class="footer-socials">
+        <a href="https://github.com/LUCKSON-BWALYA" target="_blank" rel="noopener" aria-label="GitHub"><i class="fab fa-github"></i></a>
+        <a href="https://linkedin.com/in/lb166" target="linkedin" rel="noopener" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+        <a href="mailto:lucksonbwalya166@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Toast notification -->
+  <div class="toast" id="toast">
+    <i class="fas fa-circle-check"></i>
+    <span>Message Received! I'll be in touch soon.</span>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
